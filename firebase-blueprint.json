@@ -1,0 +1,65 @@
+{
+  "entities": {
+    "SleepAssessment": {
+      "title": "Sleep Assessment Record",
+      "description": "Individual anonymous sleep assessment results and demographics",
+      "type": "object",
+      "properties": {
+        "deletion_code": {
+          "type": "string",
+          "description": "Alphanumeric deletion code generated for the user to delete their data"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO timestamp when the record was submitted"
+        },
+        "age_group": {
+          "type": "string",
+          "enum": ["<24", "25-34", "35-44", "45-54", "55-64", "65-74", ">74"],
+          "description": "Age bracket of the user"
+        },
+        "gender": {
+          "type": "string",
+          "description": "Gender of the user"
+        },
+        "occupation": {
+          "type": "string",
+          "description": "Primary occupation"
+        },
+        "occupation_other": {
+          "type": "string",
+          "description": "Custom occupation details if Other is selected"
+        },
+        "chronic_diseases": {
+          "type": "array",
+          "description": "List of chronic diseases reported"
+        },
+        "chronic_diseases_other": {
+          "type": "string",
+          "description": "Custom chronic disease if Other is selected"
+        },
+        "isi_score": {
+          "type": "integer",
+          "description": "Cumulative Insomnia Severity Index (ISI) score between 0 and 28"
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["ไม่มีนอนไม่หลับ", "เล็กน้อย", "ปานกลาง", "รุนแรง"],
+          "description": "Calculated severity classification corresponding to the ISI score"
+        },
+        "answers": {
+          "type": "array",
+          "description": "Individual ratings (0-4) for the 7 ISI severity questions"
+        }
+      },
+      "required": ["deletion_code", "timestamp", "age_group", "gender", "occupation", "chronic_diseases", "isi_score", "severity", "answers"]
+    }
+  },
+  "firestore": {
+    "/sleep_assessments/{assessmentId}": {
+      "schema": "SleepAssessment",
+      "description": "Collection of all sleep assessments submitted anonymized"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "f1",
+    "deletion_code": "A32",
+    "timestamp": "2026-06-08T00:47:09.552Z",
+    "age_group": "25-34",
+    "gender": "ชาย",
+    "occupation": "พนักงานบริษัทเอกชน",
+    "occupation_other": "",
+    "chronic_diseases": [
+      "ไม่มีโรคประจำตัว"
+    ],
+    "chronic_diseases_other": "",
+    "isi_score": 9,
+    "severity": "เล็กน้อย",
+    "answers": [
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "f2",
+    "deletion_code": "Y87",
+    "timestamp": "2026-06-09T00:47:09.553Z",
+    "age_group": "35-44",
+    "gender": "หญิง",
+    "occupation": "พนักงานบริษัทเอกชน",
+    "occupation_other": "",
+    "chronic_diseases": [
+      "ความดันโลหิตสูง",
+      "โรคซึมเศร้า/วิตกกังวล"
+    ],
+    "chronic_diseases_other": "",
+    "isi_score": 18,
+    "severity": "ปานกลาง",
+    "answers": [
+      3,
+      2,
+      3,
+      3,
+      2,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "f3",
+    "deletion_code": "M56",
+    "timestamp": "2026-06-10T00:47:09.553Z",
+    "age_group": "45-54",
+    "gender": "หญิง",
+    "occupation": "ค้าขาย/ธุรกิจส่วนตัว",
+    "occupation_other": "",
+    "chronic_diseases": [
+      "ไม่มีโรคประจำตัว"
+    ],
+    "chronic_diseases_other": "",
+    "isi_score": 6,
+    "severity": "ไม่มีนอนไม่หลับ",
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "f4",
+    "deletion_code": "Q23",
+    "timestamp": "2026-06-11T00:47:09.553Z",
+    "age_group": "55-64",
+    "gender": "ชาย",
+    "occupation": "ข้าราการ/พนักงานรัฐวิสาหกิจ",
+    "occupation_other": "",
+    "chronic_diseases": [
+      "เบาหวาน",
+      "ภาวะหยุดหายใจขณะหลับ (OSA)"
+    ],
+    "chronic_diseases_other": "",
+    "isi_score": 23,
+    "severity": "รุนแรง",
+    "answers": [
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "id": "f5",
+    "deletion_code": "K67",
+    "timestamp": "2026-06-13T00:47:09.553Z",
+    "age_group": "25-34",
+    "gender": "ไม่ระบุ",
+    "occupation": "ฟรีแลนซ์/อาชีพอิสระ",
+    "occupation_other": "",
+    "chronic_diseases": [
+      "โรคซึมเศร้า/วิตกกังวล"
+    ],
+    "chronic_diseases_other": "",
+    "isi_score": 15,
+    "severity": "ปานกลาง",
+    "answers": [
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  }
+]

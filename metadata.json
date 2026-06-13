@@ -1,0 +1,6 @@
+{
+  "name": "Insomnia Severity Index (ISI) Portal",
+  "description": "เเบบประเมินสําเนาสุขภาวะการนอนไม่หลับ (ISI Index) แบบไม่ระบุตัวตน สะสมสถิติ เปรียบเทียบ และลบข้อมูลเพื่อคุ้มครองข้อมูลส่วนบุคคล (PDPA)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
